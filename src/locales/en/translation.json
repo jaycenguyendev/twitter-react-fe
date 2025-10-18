@@ -1,0 +1,151 @@
+{
+  "common": {
+    "button": {
+      "search": "Search",
+      "cancel": "Cancel",
+      "delete": "Delete",
+      "save": "Save",
+      "profile": "Profile",
+      "update": "Update",
+      "notifications": "Notifications",
+      "logout": "Logout",
+      "like": "Like",
+      "comment": "Comment",
+      "retweeted": "Retweeted",
+      "liked": "Liked",
+      "saved": "Saved",
+      "retweet": "Retweet",
+      "loadMore": "Load More",
+      "liked-lowercase": "liked",
+      "like-lowercase": "like",
+      "likes-lowercase": "likes",
+      "reply-lowercase": "reply",
+      "explore": "Explore",
+      "follow": "Follow",
+      "unFollow": "UnFollow",
+      "edit": "Edit",
+      "sendMessage": "Send Message",
+      "reportUser": "Report this user",
+      "createNewGroupChat": "Create New Group Chat"
+    },
+    "text": {
+      "doNotHaveAnAccount": "Don't have an account?",
+      "doYouHaveAnAccount": "Do you have an account?",
+      "loginHere": "Login here !",
+      "registerHere": "Register here !",
+      "selectGender": "Please select a gender !",
+      "whatOnYourMind": "What on your mind ?",
+      "male": "Male",
+      "female": "Female",
+      "other": "Other",
+      "everyone": "Everyone",
+      "followers": "Followers",
+      "following": "Following",
+      "followed": "Followed",
+      "popular-tags": "Popular Tags",
+      "popular-users": "Who to follow?",
+      "tweet": "Tweet",
+      "typeSomething": "Type something",
+      "uploadImage": "Upload image",
+      "repliedYourComment": "Has replied your comment",
+      "commentedYourTweet": "Has commented your tweet"
+    },
+    "heading": {
+      "authenticationGreeting": "Welcome back, please login to your account !"
+    },
+    "routes": {
+      "home": "Home",
+      "search": "Search",
+      "bookmark": "Bookmark",
+      "explore": "Explore"
+    }
+  },
+  "pages": {
+    "home": "Welcome to your home page",
+    "profile": {
+      "profile": "Profile",
+      "media": "Media",
+      "liked-tweets": "Liked tweets",
+      "text": {
+        "profile": "Profile",
+        "media": "Medias",
+        "liked-tweets": "Liked tweets",
+        "editProfile": "Edit Your Profile",
+        "updateYourAvatar": "Update Your Avatar"
+      }
+    },
+    "explore": {
+      "index": "Explore",
+      "popular-users": "Popular Users",
+      "latest-tweets": "Latest Tweets",
+      "latest-medias": "Latest Medias",
+      "popular-tweets": "Popular Tweets"
+    },
+    "bookmark": "Bookmark",
+    "search": "Searching your news",
+    "hashtag": {
+      "title": "Hashtag",
+      "text": {
+        "allTweetByHashtag": "All Tweets By Hashtag"
+      }
+    },
+    "story": {
+      "title": "Story",
+      "text": {
+        "media": "Media",
+        "text": "Text",
+        "storyType": "What is your story type ?",
+        "create-story": "Create Story For Your News",
+        "view-story": "Explore Story For Your News",
+        "whoCanSee": "Who can see your story ?",
+        "save": "Save Story",
+        "cancel": "Cancel Story",
+        "preview": "Preview your story",
+        "addYourTextHere": "Add your text here !!!",
+        "chooseYourStoryToView": "Choose your story to view",
+        "delete": "Delete"
+      }
+    },
+    "tweet": {
+      "not-found": "Tweet not found",
+      "not-latest-found": "No latest tweet found",
+      "not-popular-found": "No popular tweets found",
+      "not-bookmark-found": "No bookmark tweets found",
+      "not-tweet-user-id-found": "There is no any tweets of this user which is found",
+      "not-liked-tweet-user-id-found": "There is no any liked tweets of this user which is found",
+      "not-media-user-id-found": "There is no any medias of this user which is found",
+      "create": "Create",
+      "update": "Update",
+      "delete": "Delete",
+      "report": "Report",
+      "edit": "Edit",
+      "delete_confirm": "Do you want to delete this",
+      "heading": {
+        "userLikedTweet": "User liked this tweet",
+        "userSavedTweet": "User saved this tweet",
+        "userRetweetedTweet": "User retweeted this tweet"
+      }
+    },
+    "notification": {
+      "title": "Notifications",
+      "text": {
+        "viewAllNotification": "Click to view all notifications",
+        "readAllNotification": "Read all notifications"
+      }
+    },
+    "chat": {
+      "text": {
+        "contact": "Contact",
+        "noChattingRoom": "There is no chatting room available",
+        "addNewMembers": "Add new members",
+        "createNewGroupChat": "Create New Group Chat",
+        "groupChatName": "Group Chat Name",
+        "groupChatDescription": "Group Chat Description",
+        "roomImage": "Image of the room",
+        "search": "Search",
+        "searchInput": "Searching your people...",
+        "addRoomMember": "Add new members to room"
+      }
+    }
+  }
+}
